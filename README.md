@@ -26,8 +26,8 @@ Personal page project developed with HTML, CSS and JavaScript, available in two 
 
 Open `index.html` in browser, then choose one of the two versions.
 
-## Author
+## GitHub Pages
 
-Joao Pedro Reis
-- LinkedIn: https://www.linkedin.com/in/jpedroreiss/
-- GitHub: https://github.com/jpedroreiss
+🔗 https://jpedroreiss.github.io/profileWeb/index.html
+
+
