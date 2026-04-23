@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="h-full">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pagina Pessoal - Tailwind</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Spectral:wght@400;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ["Space Grotesk", "Segoe UI", "sans-serif"],
+            body: ["Spectral", "Georgia", "serif"]
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-framework="tailwind" data-lang="en" data-theme="light" class="h-full font-body">
+  <header class="mx-auto w-[94vw] max-w-6xl py-6">
+    <div class="glass-panel p-4 md:p-5 flex flex-wrap gap-3 items-center justify-between">
+      <div>
+        <p class="eyebrow mb-1">Version 2</p>
+        <h1 class="font-display text-2xl md:text-3xl">Personal Page with Tailwind</h1>
+        <a href="index.html" class="action-link">Back to version selector</a>
+      </div>
+      <button id="themeToggle" class="theme-toggle" type="button">
+        Toggle theme: <span id="toggleLabel">Light theme</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="mx-auto w-[94vw] max-w-6xl pb-10">
+    <section class="grid grid-cols-1 lg:grid-cols-3 gap-4 mb-4">
+      <article class="glass-panel p-5 lg:col-span-2">
+        <p class="eyebrow mb-2">Profile</p>
+        <h2 id="profileName" class="font-display text-3xl mb-2">Nome</h2>
+        <p id="profileHeadline" class="text-lg mb-3">Headline</p>
+        <p id="profileSummary">Summary</p>
+      </article>
+
+      <article class="glass-panel p-5">
+        <h2 class="section-title">Contact</h2>
+        <ul class="space-y-2">
+          <li><strong>Email:</strong> <span id="contactEmail"></span></li>
+          <li><strong>Phone:</strong> <span id="contactPhone"></span></li>
+          <li><strong>Location:</strong> <span id="contactLocation"></span></li>
+          <li><strong>LinkedIn:</strong> <a id="contactLinkedin" target="_blank" rel="noreferrer">Profile</a></li>
+          <li><strong>GitHub:</strong> <a id="contactGithub" target="_blank" rel="noreferrer">Repository</a></li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+      <article class="glass-panel p-5">
+        <h2 class="section-title">Education</h2>
+        <ul id="educationList" class="space-y-2"></ul>
+      </article>
+
+      <article class="glass-panel p-5">
+        <h2 class="section-title">Interests</h2>
+        <ul id="interestList" class="space-y-2"></ul>
+      </article>
+    </section>
+
+    <section class="glass-panel p-5 mb-4">
+      <h2 class="section-title">Experience</h2>
+      <div id="experienceList" class="grid grid-cols-1 gap-3"></div>
+    </section>
+
+    <section class="glass-panel p-5 mb-4">
+      <h2 class="section-title">Skills</h2>
+      <div id="skillsList"></div>
+    </section>
+
+    <section class="glass-panel p-5">
+      <h2 class="section-title">Projects</h2>
+      <div id="projectsList" class="grid grid-cols-1 md:grid-cols-2 gap-3"></div>
+    </section>
+  </main>
+
+  <script src="assets/js/profile-data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
